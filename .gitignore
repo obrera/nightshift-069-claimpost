@@ -1,0 +1,6 @@
+.codex
+node_modules
+dist
+.DS_Store
+.claimpost-data/
+npm-debug.log*

@@ -1,0 +1,13 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      PORT: 3000
+    restart: unless-stopped
+    volumes:
+      - claimpost-data:/app/.claimpost-data
+
+volumes:
+  claimpost-data:
